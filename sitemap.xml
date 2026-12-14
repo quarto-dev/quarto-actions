@@ -2,70 +2,70 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/publish-readme.html</loc>
-    <lastmod>2026-12-07T00:33:39.252Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.690Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-07-publish-single-format.html</loc>
-    <lastmod>2026-12-07T00:33:39.348Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.920Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-04-render-no-publish.html</loc>
-    <lastmod>2026-12-07T00:33:39.310Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.779Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-05-non-top-level.html</loc>
-    <lastmod>2026-12-07T00:33:39.322Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.790Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-02-freeze.html</loc>
-    <lastmod>2026-12-07T00:33:39.283Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.715Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/setup.html</loc>
-    <lastmod>2026-12-07T00:33:39.369Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.939Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/render.html</loc>
-    <lastmod>2026-12-07T00:33:39.372Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.941Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples.html</loc>
-    <lastmod>2026-12-07T00:33:39.377Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.946Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/setup-readme.html</loc>
-    <lastmod>2026-12-07T00:33:39.244Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.683Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/render-readme.html</loc>
-    <lastmod>2026-12-07T00:33:39.248Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.686Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/index.html</loc>
-    <lastmod>2026-12-07T00:33:39.367Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.937Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples-readme.html</loc>
-    <lastmod>2026-12-07T00:33:39.257Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.693Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/publish.html</loc>
-    <lastmod>2026-12-07T00:33:39.375Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.944Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-08-publish-to-others-services.html</loc>
-    <lastmod>2026-12-07T00:33:39.360Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.930Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-01-basics.html</loc>
-    <lastmod>2026-12-07T00:33:39.270Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.704Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-03-dependencies.html</loc>
-    <lastmod>2026-12-07T00:33:39.297Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.769Z</lastmod>
   </url>
   <url>
     <loc>https://quarto-dev.github.io/quarto-actions/examples/example-06-no-render.html</loc>
-    <lastmod>2026-12-07T00:33:39.336Z</lastmod>
+    <lastmod>2026-12-14T00:39:49.909Z</lastmod>
   </url>
 </urlset>
